@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+select,
+button,
+textarea {
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.action-btn,
+.field > button {
+  margin-bottom: 16px;
+}
+
+.field {
+  margin-top: 16px;
+}
+
+.field-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.copy-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+#status {
+  margin-top: 14px;
+  font-weight: 600;
+}

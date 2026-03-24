@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PQC ML-KEM 測試頁</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>PQC ML-KEM 測試網頁</h1>
+
+      <div class="controls">
+        <label for="mode">加密模式</label>
+        <select id="mode">
+          <option value="ML-KEM-512">ML-KEM-512</option>
+          <option value="ML-KEM-768">ML-KEM-768</option>
+          <option value="ML-KEM-1024">ML-KEM-1024</option>
+        </select>
+        <label for="textFormat">文字顯示</label>
+        <select id="textFormat">
+          <option value="hex" selected>Hex 格式</option>
+          <option value="c_hex">0xAB 格式</option>
+        </select>
+        <button id="clearBtn" type="button">Clear</button>
+      </div>
+
+      <div class="field">
+        <button id="generateBtn" type="button">Generate Key</button>
+        <div class="field-header">
+          <label for="publicKey">Public Key (hex, <span id="publicKeyBytes">0</span> bytes)</label>
+          <button class="copy-btn" type="button" data-target="publicKey">複製</button>
+        </div>
+        <textarea id="publicKey" rows="8" readonly></textarea>
+      </div>
+
+      <div class="field">
+        <div class="field-header">
+          <label for="secretKey">Secret Key (hex, <span id="secretKeyBytes">0</span> bytes)</label>
+          <button class="copy-btn" type="button" data-target="secretKey">複製</button>
+        </div>
+        <textarea id="secretKey" rows="8" readonly></textarea>
+      </div>
+
+      <div class="field">
+        <button id="encapsulateBtn" type="button">Encapsulation</button>
+        <div class="field-header">
+          <label for="ciphertext">Ciphertext (ct, hex, <span id="ciphertextBytes">0</span> bytes)</label>
+          <button class="copy-btn" type="button" data-target="ciphertext">複製</button>
+        </div>
+        <textarea id="ciphertext" rows="6" readonly></textarea>
+      </div>
+
+      <div class="field">
+        <div class="field-header">
+          <label for="sharedSecret">Shared Secret Key (hex, <span id="sharedSecretBytes">0</span> bytes)</label>
+          <button class="copy-btn" type="button" data-target="sharedSecret">複製</button>
+        </div>
+        <textarea id="sharedSecret" rows="4" readonly></textarea>
+      </div>
+
+      <div class="field">
+        <button id="decapsulateBtn" class="action-btn" type="button">Decapsulation</button>
+        <div class="field-header">
+          <label for="decSharedSecret">Decapsulation Shared Secret Key (hex, <span id="decSharedSecretBytes">0</span> bytes)</label>
+          <button class="copy-btn" type="button" data-target="decSharedSecret">複製</button>
+        </div>
+        <textarea id="decSharedSecret" rows="4" readonly></textarea>
+      </div>
+
+      <p id="status"></p>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
